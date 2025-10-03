@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <ul>
+            <li id="CC">Currency Converter</li>
+            <li id="ER">Excahnge Rates</li>
+            <li id="AB">About</li>
+            <li id="CT">Contact</li>
+        </ul>
+    </div>
+    <div class="topbox">
+        <h1>CURRENCY CONVERTER</h1>
+    </div>
+    <div class="box">
+        <div class="innerbox">
+            <div class="innerupper">
+                <div class="rate"></div>
+                <div class="bestcurr"></div>
+                <input type="number" class="input" id="curr1">
+                <p class="equalsto"> = </p>
+                <p type="number" class="output" id="curr2"></p>
+            </div>
+            <div class="innerlower">
+                <div class="inputholders">
+                    <select name="Country1" class="country" id="cont1"></select>
+                </div>
+                <button class="exchangebtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 17" aria-hidden="true"
+                        class="excimg">
+                        <path fill="currentColor" fill-rule="evenodd"
+                            d="M11.726 1.273l2.387 2.394H.667V5h13.446l-2.386 2.393.94.94 4-4-4-4-.94.94zM.666 12.333l4 4 .94-.94L3.22 13h13.447v-1.333H3.22l2.386-2.394-.94-.94-4 4z"
+                            clip-rule="evenodd"></path>
+                    </svg>
+                </button>
+                <div class="inputholders">
+                    <select name="Country2" class="country" id="cont2"></select>
+                </div>
+                <div class="convertbuttons">
+                    <button class="convertbtn">CONVERT</button>
+                    <button class="bestconvertbtn">BESTCONVERT</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

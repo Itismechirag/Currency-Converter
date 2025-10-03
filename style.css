@@ -1,0 +1,245 @@
+:root {
+    --priclr: rgb(52, 58, 64);
+    --bgclr: rgb(240, 240, 240);
+    --secclr: rgb(255, 215, 0);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--bgclr);
+}
+
+.navbar {
+    position: sticky;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 6.4vh;
+    background-color: var(--priclr);
+    border-bottom: 2px solid white;
+}
+
+.navbar ul {
+    display: flex;
+    height: 100%;
+}
+
+.navbar ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    color: var(--secclr);
+    height: 100%;
+    width: 25vw;
+    font-size: large;
+}
+
+.navbar ul li:active {
+    background-color: green;
+}
+
+.navbar ul li:hover {
+    background-color: rgb(34 38 42);
+    box-shadow: inset 1px 1px 10px 1px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.topbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+    height: 28vh;
+    width: 100vw;
+    background-color: var(--priclr);
+    color: var(--secclr);
+    background-image: url(https://currencylayer.com/site_images/world_map_dots.png);
+}
+
+.topbox>h1 {
+    font-size: 5vw;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 65.66vh;
+    width: 100vw;
+    background-image: url(https://currencylayer.com/site_images/world_map_dots.png);
+    flex-direction: column;
+    line-height: 30px;
+    gap: 20px;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.innerbox {
+    height: 73%;
+    width: 50%;
+    border: 2px solid gray;
+    border-radius: 15px;
+    background-color: var(--secclr);
+}
+
+.innerupper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    height: 30%;
+    width: 100%;
+    border-bottom: 2px solid gray;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.equalsto {
+    color: black;
+    font-size: 40px;
+}
+
+.rate {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    top: 1px;
+    text-wrap: nowrap;
+}
+
+.bestcurr {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 1px;
+    text-wrap: nowrap;
+}
+
+.input {
+    border: 1px solid gray;
+    outline: none;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: var(--priclr);
+    height: 50%;
+    width: 35%;
+    font-size: 20px;
+    overflow: scroll;
+    background-color: var(--bgclr);
+    border-radius: 7px;
+}
+
+.output {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+    height: 50%;
+    width: 35%;
+    font-size: 20px;
+    overflow: scroll;
+    background-color: var(--bgclr);
+    border-radius: 7px;
+}
+
+.innerlower {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    justify-content: center;
+    height: 70%;
+    width: 100%;
+}
+
+.convertbuttons {
+    display: flex;
+    justify-content: center;
+    gap: 15%;
+    height: 16%;
+    width: 100%;
+}
+
+.convertbtn, .bestconvertbtn {
+    border: none;
+    height: 100%;
+    width: 24%;
+    background-color: var(--priclr);
+    border-radius: 20px;
+    color: var(--bgclr);
+    font-size: 1.1vw;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: inset 1px 1px 5px 1px;
+}
+
+button:active {
+    box-shadow: none;
+
+}
+
+.exchangebtn {
+    box-shadow: inset 1px 1px 5px 0px;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    bottom: 54.5%;
+}
+
+.inputholders {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 85%;
+    height: 20%;
+    border: 2px solid gray;
+    border-radius: 25px;
+    background-color: var(--bgclr);
+}
+
+.country {
+    height: 90%;
+    margin-left: 20px;
+    flex-grow: 1;
+    border: none;
+    background: none;
+    outline: none;
+    border-radius: 25px;
+}
+
+.country * {
+    color: var(--priclr);
+}
+
+
+.excimg {
+    transform: rotate(90deg);
+    height: 80%;
+    width: 80%;
+}
+
+
+#togglebox {
+    height: 65.66vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
